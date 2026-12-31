@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul Basumatary – 24-Hour Electrician Service | Electronic City, Bengaluru</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased pb-24 md:pb-0">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <header class="relative overflow-hidden bg-slate-950 border-b border-slate-800/80">
+        <!-- Subtle ambient amber glow -->
+        <div class="absolute -top-24 -right-24 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-32 -left-24 w-64 h-64 bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-500 via-amber-300 to-yellow-500"></div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-12 sm:pt-12 sm:pb-16 relative z-10">
+            <!-- 24-Hour Availability Badge -->
+            <div class="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-400/40 text-amber-300 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide mb-5">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+                <span>24-Hour Availability &bull; Emergency Electrician</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white">
+                Rahul Basumatary
+                <span class="text-amber-400 block mt-1">24-Hour Electrician Service</span>
+            </h1>
+
+            <p class="mt-4 text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Fast, reliable electrical maintenance, panel work, and breakdown repair across <span class="text-white font-semibold">Electronic City &amp; Konappana Agrahara</span>, Bengaluru.
+            </p>
+
+            <!-- Phone Number Display Pill -->
+            <div class="mt-4 inline-flex items-center gap-2 text-amber-300 text-sm sm:text-base font-bold bg-slate-900/90 border border-slate-800 px-4 py-2 rounded-xl">
+                <i class="fa-solid fa-phone-volume text-amber-400"></i>
+                <span class="phone-display-text">+91 94610 43792</span>
+            </div>
+
+            <!-- Quick Call & WhatsApp Buttons -->
+            <div class="mt-7 flex flex-col sm:flex-row gap-3 sm:gap-4 max-w-md sm:max-w-none">
+                <a id="heroCallBtn" href="tel:+919461043792"
+                   class="inline-flex items-center justify-center gap-2.5 bg-amber-400 hover:bg-amber-300 active:scale-[0.98] text-slate-950 font-extrabold text-base px-7 py-3.5 rounded-xl shadow-lg shadow-amber-500/20 transition">
+                    <i class="fa-solid fa-phone text-sm"></i>
+                    <span>Call Now</span>
+                </a>
+                <a id="heroWhatsappBtn" href="https://wa.me/919461043792" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 active:scale-[0.98] text-white font-extrabold text-base px-7 py-3.5 rounded-xl shadow-lg shadow-emerald-600/20 transition">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="#inquiry-section"
+                   class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-100 font-semibold text-base px-6 py-3.5 rounded-xl transition">
+                    <i class="fa-regular fa-clipboard"></i>
+                    <span>Book Service</span>
+                </a>
+            </div>
+
+            <!-- Trust Strip -->
+            <div class="mt-9 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 pt-6 border-t border-slate-800/80">
+                <div class="flex items-center gap-3 bg-slate-900/70 border border-slate-800 rounded-xl px-4 py-3">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white text-sm">Fast Response</p>
+                        <p class="text-xs text-slate-400">Day &amp; night breakdown support</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-slate-900/70 border border-slate-800 rounded-xl px-4 py-3">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white text-sm">Neat &amp; Safe Work</p>
+                        <p class="text-xs text-slate-400">Proper termination &amp; testing</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-slate-900/70 border border-slate-800 rounded-xl px-4 py-3">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white text-sm">Local Specialist</p>
+                        <p class="text-xs text-slate-400">Electronic City &amp; nearby areas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-12 sm:space-y-16">
+
+        <!-- SERVICES SECTION -->
+        <section id="services-section" aria-labelledby="services-heading">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+                <div>
+                    <p class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Services</p>
+                    <h2 id="services-heading" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+                        Interactive Service Booking
+                    </h2>
+                </div>
+                <p class="text-sm text-slate-400">Tap any card button to pre-fill the inquiry form.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                <!-- 1. DB Dressing -->
+                <article class="bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-800 hover:border-amber-400/70 transition flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-400/15 text-amber-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">DB Dressing</h3>
+                        <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+                            MCB, RCCB, distribution boards, neat wire routing, ferrule labeling, and balanced phase load setup.
+                        </p>
+                    </div>
+                    <button type="button" data-service="DB Dressing"
+                            class="book-service-btn mt-5 w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-amber-400 hover:text-slate-950 text-amber-300 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <span>Book DB Dressing</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- 2. DOL & Star-Delta Motor Starter -->
+                <article class="bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-800 hover:border-amber-400/70 transition flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-400/15 text-amber-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">DOL &amp; Star-Delta Motor Starter</h3>
+                        <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+                            Starter wiring, contactor &amp; overload relay replacement, timer checks, and motor panel troubleshooting.
+                        </p>
+                    </div>
+                    <button type="button" data-service="DOL & Star-Delta Motor Starter"
+                            class="book-service-btn mt-5 w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-amber-400 hover:text-slate-950 text-amber-300 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <span>Book Motor Starter</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- 3. Inverter / UPS Setup & Repair -->
+                <article class="bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-800 hover:border-amber-400/70 transition flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-400/15 text-amber-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-car-battery"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Inverter / UPS Setup &amp; Repair</h3>
+                        <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+                            Home and office inverter installation, battery wiring, changeover setup, backup load check, and fault repair.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Inverter / UPS Setup & Repair"
+                            class="book-service-btn mt-5 w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-amber-400 hover:text-slate-950 text-amber-300 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <span>Book Inverter / UPS</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- 4. Electrical Breakdown Troubleshooting -->
+                <article class="bg-slate-900 rounded-2xl p-5 sm:p-6 border border-amber-500/40 hover:border-amber-400 transition flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Electrical Breakdown Troubleshooting</h3>
+                        <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+                            Urgent short-circuit repair, frequent MCB tripping, phase failure, burning smell, and no-power emergencies.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Electrical Breakdown Troubleshooting"
+                            class="book-service-btn mt-5 w-full inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <span>Book Urgent Repair</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- 5. Cable Termination -->
+                <article class="bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-800 hover:border-amber-400/70 transition flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-400/15 text-amber-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Cable Termination</h3>
+                        <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+                            Safe lug crimping, heat-shrink insulation, armored/unarmored cable glanding, and secure busbar connections.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Cable Termination"
+                            class="book-service-btn mt-5 w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-amber-400 hover:text-slate-950 text-amber-300 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <span>Book Cable Work</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- 6. Lighting / Wiring Installation -->
+                <article class="bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-800 hover:border-amber-400/70 transition flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-400/15 text-amber-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Lighting / Wiring Installation</h3>
+                        <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+                            Switches, sockets, ceiling fans, LED lights, exhaust fans, geyser points, and full room/shop wiring.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Lighting / Wiring Installation"
+                            class="book-service-btn mt-5 w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-amber-400 hover:text-slate-950 text-amber-300 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <span>Book Lighting / Wiring</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SERVICE AREAS SECTION -->
+        <section id="areas-section" aria-labelledby="areas-heading" class="bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-800">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                <div>
+                    <p class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Service Areas</p>
+                    <h2 id="areas-heading" class="text-xl sm:text-2xl font-extrabold text-white mt-1">
+                        Covering Electronic City &amp; Nearby
+                    </h2>
+                </div>
+                <span class="text-xs sm:text-sm text-slate-400">Tap an area to select it in the form</span>
+            </div>
+
+            <div class="flex flex-wrap gap-2.5" id="areaPillsContainer">
+                <button type="button" data-area="Electronic City Phase 1" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-amber-400 text-slate-950 border border-amber-300 transition">
+                    <i class="fa-solid fa-location-dot text-xs"></i>
+                    <span>Electronic City Phase 1</span>
+                </button>
+                <button type="button" data-area="Electronic City Phase 2" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-200 border border-slate-700 hover:border-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+                    <span>Electronic City Phase 2</span>
+                </button>
+                <button type="button" data-area="Konappana Agrahara" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-200 border border-slate-700 hover:border-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+                    <span>Konappana Agrahara</span>
+                </button>
+                <button type="button" data-area="Doddathoguru" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-200 border border-slate-700 hover:border-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+                    <span>Doddathoguru</span>
+                </button>
+                <button type="button" data-area="Bommasandra" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-200 border border-slate-700 hover:border-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+                    <span>Bommasandra</span>
+                </button>
+                <button type="button" data-area="Hebbagodi" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-200 border border-slate-700 hover:border-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+                    <span>Hebbagodi</span>
+                </button>
+                <button type="button" data-area="Neeladri Nagar" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-200 border border-slate-700 hover:border-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+                    <span>Neeladri Nagar</span>
+                </button>
+                <button type="button" data-area="Nearby Areas" class="area-pill inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-200 border border-slate-700 hover:border-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+                    <span>Nearby Areas</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- INQUIRY FORM SECTION -->
+        <section id="inquiry-section" aria-labelledby="inquiry-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-7 bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-800">
+                <p class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Quick Inquiry</p>
+                <h2 id="inquiry-heading" class="text-2xl font-extrabold text-white mt-1">
+                    Send Request on WhatsApp
+                </h2>
+                <p class="text-sm text-slate-400 mt-1">Fill in your details below to open WhatsApp with a pre-filled message.</p>
+
+                <!-- Inline Validation Message -->
+                <div id="formErrorBox" class="hidden mt-4 p-3.5 rounded-xl bg-red-500/15 border border-red-500/40 text-red-300 text-sm flex items-start gap-2.5" role="alert">
+                    <i class="fa-solid fa-circle-exclamation mt-0.5"></i>
+                    <span id="formErrorText">Please fill in all required fields.</span>
+                </div>
+
+                <!-- Inline Success Notice -->
+                <div id="formSuccessBox" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm flex items-start gap-2.5" role="status">
+                    <i class="fa-solid fa-circle-check mt-0.5"></i>
+                    <span>WhatsApp message is ready! Tap the link if it didn't open automatically.</span>
+                </div>
+
+                <form id="inquiryForm" class="mt-6 space-y-4" novalidate>
+                    <!-- Name & Phone -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="customerName" class="block text-sm font-semibold text-slate-200 mb-1.5">
+                                Name <span class="text-amber-400">*</span>
+                            </label>
+                            <input type="text" id="customerName" placeholder="Your full name" required
+                                   class="w-full px-4 py-3 rounded-xl border border-slate-700 bg-slate-950 text-white placeholder-slate-500 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 outline-none text-sm transition">
+                        </div>
+                        <div>
+                            <label for="customerPhone" class="block text-sm font-semibold text-slate-200 mb-1.5">
+                                Phone Number <span class="text-amber-400">*</span>
+                            </label>
+                            <input type="tel" id="customerPhone" placeholder="10-digit mobile number" inputmode="numeric" maxlength="13" required
+                                   class="w-full px-4 py-3 rounded-xl border border-slate-700 bg-slate-950 text-white placeholder-slate-500 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 outline-none text-sm transition">
+                        </div>
+                    </div>
+
+                    <!-- Service Needed & Area -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="serviceNeeded" class="block text-sm font-semibold text-slate-200 mb-1.5">
+                                Service Needed <span class="text-amber-400">*</span>
+                            </label>
+                            <select id="serviceNeeded" required
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-700 bg-slate-950 text-white focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 outline-none text-sm transition">
+                                <option value="DB Dressing">DB Dressing</option>
+                                <option value="DOL & Star-Delta Motor Starter">DOL &amp; Star-Delta Motor Starter</option>
+                                <option value="Inverter / UPS Setup & Repair">Inverter / UPS Setup &amp; Repair</option>
+                                <option value="Electrical Breakdown Troubleshooting">Electrical Breakdown Troubleshooting</option>
+                                <option value="Cable Termination">Cable Termination</option>
+                                <option value="Lighting / Wiring Installation">Lighting / Wiring Installation</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="serviceArea" class="block text-sm font-semibold text-slate-200 mb-1.5">
+                                Area <span class="text-amber-400">*</span>
+                            </label>
+                            <select id="serviceArea" required
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-700 bg-slate-950 text-white focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 outline-none text-sm transition">
+                                <option value="Electronic City Phase 1">Electronic City Phase 1</option>
+                                <option value="Electronic City Phase 2">Electronic City Phase 2</option>
+                                <option value="Konappana Agrahara">Konappana Agrahara</option>
+                                <option value="Doddathoguru">Doddathoguru</option>
+                                <option value="Bommasandra">Bommasandra</option>
+                                <option value="Hebbagodi">Hebbagodi</option>
+                                <option value="Neeladri Nagar">Neeladri Nagar</option>
+                                <option value="Nearby Areas">Nearby Areas</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Message -->
+                    <div>
+                        <label for="problemMessage" class="block text-sm font-semibold text-slate-200 mb-1.5">
+                            Message / Problem Details
+                        </label>
+                        <textarea id="problemMessage" rows="3" placeholder="Example: Main MCB tripping repeatedly, need urgent check..."
+                                  class="w-full px-4 py-3 rounded-xl border border-slate-700 bg-slate-950 text-white placeholder-slate-500 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 outline-none text-sm transition resize-none"></textarea>
+                    </div>
+
+                    <!-- Direct Submit to WhatsApp Button -->
+                    <button type="submit"
+                            class="w-full inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 active:scale-[0.99] text-white font-extrabold text-base py-3.5 px-6 rounded-xl shadow-lg shadow-emerald-600/20 transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Submit on WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right Column: Quick Direct Contact Card -->
+            <aside class="lg:col-span-5 bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-800 space-y-5">
+                <div>
+                    <h3 class="text-lg font-bold text-amber-400 flex items-center gap-2">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>Direct Emergency Contact</span>
+                    </h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                        Power trip, short circuit, or phase failure? Call directly anytime for 24-hour electrical support in Electronic City &amp; Konappana Agrahara.
+                    </p>
+                </div>
+
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
+                    <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Mobile / WhatsApp</p>
+                    <p class="text-xl font-extrabold text-white mt-1 phone-display-text">+91 94610 43792</p>
+                </div>
+
+                <div class="flex flex-col gap-3">
+                    <a id="sideCallBtn" href="tel:+919461043792"
+                       class="w-full inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <i class="fa-solid fa-phone text-xs"></i>
+                        <span>Call Rahul Now</span>
+                    </a>
+                    <a id="sideWhatsappBtn" href="https://wa.me/919461043792" target="_blank" rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-emerald-400 font-bold text-sm py-3 px-4 rounded-xl transition">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+
+                <p class="text-xs text-slate-400 pt-2 border-t border-slate-800">
+                    Tip: You can attach a photo of your DB panel, starter, or switchboard inside WhatsApp for faster diagnosis.
+                </p>
+            </aside>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-slate-950 border-t border-slate-800 text-slate-400">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+            <div>
+                <p class="text-white font-semibold text-sm">Rahul Basumatary – 24-Hour Electrician Service</p>
+                <p class="text-xs text-slate-500 mt-1">Electronic City / Konappana Agrahara, Bengaluru</p>
+            </div>
+            <div class="flex items-center gap-5 text-sm font-semibold">
+                <a id="footerCallLink" href="tel:+919461043792" class="text-amber-400 hover:text-amber-300 inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-xs"></i> Call
+                </a>
+                <a id="footerWhatsappLink" href="https://wa.me/919461043792" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== STICKY MOBILE BOTTOM ACTION BAR ==================== -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-slate-950/95 backdrop-blur border-t border-slate-800 px-3 py-2.5 shadow-2xl">
+        <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+            <a id="stickyCallBtn" href="tel:+919461043792"
+               class="inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 active:scale-[0.98] text-slate-950 font-extrabold text-sm py-3 px-4 rounded-xl transition">
+                <i class="fa-solid fa-phone text-xs"></i>
+                <span>Call Now</span>
+            </a>
+            <a id="stickyWhatsappBtn" href="https://wa.me/919461043792" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 active:scale-[0.98] text-white font-extrabold text-sm py-3 px-4 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp text-base"></i>
+                <span>WhatsApp</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ==================== CONFIGURATION & INTERACTIVITY ==================== -->
+    <script>
+        /**
+         * Single place to manage Rahul's business contact details.
+         */
+        const CONFIG = {
+            businessName: "Rahul Basumatary – 24-Hour Electrician Service",
+            phoneDisplay: "+91 94610 43792",
+            telLink: "tel:+919461043792",
+            whatsappNumber: "919461043792",
+            defaultGreeting: "Hello Rahul, I need 24-hour electrician service in Electronic City / Konappana Agrahara."
+        };
+
+        document.addEventListener("DOMContentLoaded", () => {
+            // Apply phone display text
+            document.querySelectorAll(".phone-display-text").forEach(el => {
+                el.textContent = CONFIG.phoneDisplay;
+            });
+
+            // Apply tel: and WhatsApp links across all buttons
+            const defaultWaHref = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(CONFIG.defaultGreeting)}`;
+
+            ["heroCallBtn", "sideCallBtn", "footerCallLink", "stickyCallBtn"].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.setAttribute("href", CONFIG.telLink);
+            });
+
+            ["heroWhatsappBtn", "sideWhatsappBtn", "footerWhatsappLink", "stickyWhatsappBtn"].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.setAttribute("href", defaultWaHref);
+            });
+
+            // Elements
+            const serviceSelect = document.getElementById("serviceNeeded");
+            const areaSelect = document.getElementById("serviceArea");
+            const inquirySection = document.getElementById("inquiry-section");
+            const inquiryForm = document.getElementById("inquiryForm");
+            const formErrorBox = document.getElementById("formErrorBox");
+            const formErrorText = document.getElementById("formErrorText");
+            const formSuccessBox = document.getElementById("formSuccessBox");
+            const areaPills = document.querySelectorAll(".area-pill");
+            const bookServiceButtons = document.querySelectorAll(".book-service-btn");
+
+            // Interactive service booking cards -> pre-fill dropdown & scroll to form
+            bookServiceButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const selectedService = btn.getAttribute("data-service");
+                    if (selectedService && serviceSelect) {
+                        serviceSelect.value = selectedService;
+                    }
+                    inquirySection.scrollIntoView({ behavior: "smooth", block: "start" });
+                    setTimeout(() => {
+                        const nameInput = document.getElementById("customerName");
+                        if (nameInput) nameInput.focus();
+                    }, 450);
+                });
+            });
+
+            // Service area pills -> highlight active pill & sync dropdown
+            function setActiveAreaPill(areaName) {
+                areaPills.forEach(pill => {
+                    const isActive = pill.getAttribute("data-area") === areaName;
+                    pill.classList.toggle("bg-amber-400", isActive);
+                    pill.classList.toggle("text-slate-950", isActive);
+                    pill.classList.toggle("border-amber-300", isActive);
+
+                    pill.classList.toggle("bg-slate-800", !isActive);
+                    pill.classList.toggle("text-slate-200", !isActive);
+                    pill.classList.toggle("border-slate-700", !isActive);
+
+                    const icon = pill.querySelector("i");
+                    if (icon) {
+                        icon.classList.toggle("text-amber-400", !isActive);
+                    }
+                });
+            }
+
+            areaPills.forEach(pill => {
+                pill.addEventListener("click", () => {
+                    const areaName = pill.getAttribute("data-area");
+                    if (areaName) {
+                        areaSelect.value = areaName;
+                        setActiveAreaPill(areaName);
+                    }
+                });
+            });
+
+            areaSelect.addEventListener("change", () => {
+                setActiveAreaPill(areaSelect.value);
+            });
+
+            // Form validation & direct WhatsApp submission
+            inquiryForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+                formErrorBox.classList.add("hidden");
+                formSuccessBox.classList.add("hidden");
+
+                const name = document.getElementById("customerName").value.trim();
+                const phoneRaw = document.getElementById("customerPhone").value.trim();
+                const digitsOnly = phoneRaw.replace(/\D/g, "");
+                const service = serviceSelect.value;
+                const area = areaSelect.value;
+                const message = document.getElementById("problemMessage").value.trim();
+
+                if (!name) {
+                    formErrorText.textContent = "Please enter your name.";
+                    formErrorBox.classList.remove("hidden");
+                    document.getElementById("customerName").focus();
+                    return;
+                }
+
+                if (digitsOnly.length < 10) {
+                    formErrorText.textContent = "Please enter a valid 10-digit phone number.";
+                    formErrorBox.classList.remove("hidden");
+                    document.getElementById("customerPhone").focus();
+                    return;
+                }
+
+                const prefilledText = [
+                    `Hello Rahul, I need an Electrician Service:`,
+                    ``,
+                    `Name: ${name}`,
+                    `Phone: ${phoneRaw}`,
+                    `Service: ${service}`,
+                    `Area: ${area}`,
+                    `Message: ${message || "Please call me back for inspection / repair."}`
+                ].join("\n");
+
+                const waUrl = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(prefilledText)}`;
+                formSuccessBox.classList.remove("hidden");
+                window.open(waUrl, "_blank", "noopener,noreferrer");
+            });
+        });
+    </script>
+</body>
+</html>
